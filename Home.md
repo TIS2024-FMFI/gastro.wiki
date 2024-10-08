@@ -1,4 +1,4 @@
-# Zápisnica zo stretnutia
+# Zápisnica zo stretnutia 1.10.
 **Dátum**: 1.10.2024 18:34
 **Prítomní**: všetci
 
