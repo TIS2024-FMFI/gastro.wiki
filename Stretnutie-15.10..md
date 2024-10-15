@@ -21,6 +21,8 @@ Treba upraviť v katalógu časť 2.1. Predpokladáme, že možnosť pridávať 
 * Pridat do SPP dropdownu pri vytvarani cesty meno zodpovedneho riesitela
 * ~moznosti editovania udajov~ Pridať podrobnejšie vysvetlivky/návod k vypĺňaniu
 
+Potrebujeme sa spýtať cvičiaceho, či treba forknúť repozitár Pracovné Cesty a Prítomnosť na pracovisku alebo robiť do toho.
+
 _3.Zistiť všetky otázky na zadávateľku_
 
 Pani sekretárky sa potrebujeme spýtať, za aké obdobie sa počítajú gastrolístky a či potrebuje vygenerované tabuľky aj archivovať alebo jej stačí mať k dispozícii tabuľku za aktuálny mesiac. Takisto potrebujeme vedieť, presne aké maily sa majú generovať a kedy.
