@@ -13,7 +13,7 @@ Všetci okrem Lei rozchodili systém Prítomnosť na pracovisku. Lea si to rozch
 
 _2. Pokračovanie v Moqups_
 
-Navrhovali sme rozhranie na deaktiváciu používateľov v systéme Pracovné cesty. Do systému Prítomnosť na pracovisku sa nám konečne podarilo prihlásiť ako Vedúci katedry a tak sme mohli urobiť navrh zmien v časti Žiadosti. Vytvorili sme interfajs na deaktiváciu používateľov v systéme Pracovné cesty.
+Navrhovali sme rozhranie na deaktiváciu používateľov v systéme Pracovné cesty. Do systému Prítomnosť na pracovisku sa nám konečne podarilo prihlásiť ako Vedúci katedry a tak sme mohli urobiť navrh zmien v časti Žiadosti. Vytvorili sme interfejs na deaktiváciu používateľov v systéme Pracovné cesty.
 
 _3. Ciele do ďaľšieho stretnutia_
 
