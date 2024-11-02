@@ -9,7 +9,7 @@
 
 _1. Zhrnutie splnených cieľov od posledného stretnutia_
 
-Všetci okrem Lei rozchodili systém Prítomnosť na pracovisku.Lea si to rozchodí teraz s Jurajom. Piatkové stretnutie prebehlo v poriadku a Majka a Lea pokračovali v Moqups samostane ešte aj v nedeľu. Ostali len 3 posledné veci, ktoré treba doriešiť. KP bol dopracovaný do finálnej podoby a odoslaný na skontrolovanie zadávateľke a cvičiacemu. Po následnej komunikácii medzi zadávateľkou vyplynula ešte jedna požiadavka na systém Paracovné cety. Aby bola zrealizovateľná požiadavka 3.3.19. je potrebné pridať okno na pre administrátora na zadanie ceny, ktorú treba preplatiť za obedy.
+Všetci okrem Lei rozchodili systém Prítomnosť na pracovisku. Lea si to rozchodí teraz s Jurajom. Piatkové stretnutie prebehlo v poriadku a Majka a Lea pokračovali v Moqups samostane ešte aj v nedeľu. Ostali len 3 posledné veci, ktoré treba doriešiť. KP bol dopracovaný do finálnej podoby a odoslaný na skontrolovanie zadávateľke a cvičiacemu. Po následnej komunikácii medzi zadávateľkou vyplynula ešte jedna požiadavka na systém Paracovné cety. Aby bola zrealizovateľná požiadavka 3.3.19. je potrebné pridať okno na pre administrátora na zadanie ceny, ktorú treba preplatiť za obedy.
 
 _2. Pokračovanie v Moqups_
 
