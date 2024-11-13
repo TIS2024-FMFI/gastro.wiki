@@ -6,7 +6,7 @@
 1. Zhrnutie splnených cieľov od posledného stretnutia
 1. Začať tvorbu Testovacích scenárov
 1. Rozdeliť Issues - UML diagramy
-1. Zhrnutie splnených cieľov od posledného stretnutia
+1. Ciele do ďaľšieho stretnutia
 
 _1. Zhrnutie splnených cieľov od posledného stretnutia_
 
@@ -20,7 +20,7 @@ _3. Rozdeliť Issues - UML diagramy_
 
 Návrh úprav perzistetnej vrstvy [#17](https://github.com/TIS2024-FMFI/gastro/issues/17) spravil Nikolas rovno tu. Lea si vezme na starosť class diagram ([#13](https://github.com/TIS2024-FMFI/gastro/issues/13)). Nikolas si pozrie state diagram zo systému cesty a zváži, ktoré stavy by sa dali odstrániť ([#14](https://github.com/TIS2024-FMFI/gastro/issues/14)). Juraj bude pracovať na componet diagramoch ([#12](https://github.com/TIS2024-FMFI/gastro/issues/12)).
 
-_4. Ciele do ďaľšieho stretnutia___
+_4. Ciele do ďaľšieho stretnutia_
 * Lea bude pracovať na [#13](https://github.com/TIS2024-FMFI/gastro/issues/13) a dohodne stretnutie so zadávateľkou na skonzultovanie návrhov používateľského rozhrania.
 * Majka napíše popis k návrhu používateľského rozhrania (kde je čo nové, aby sme to ľahko vysvetlili zadávateľke) a bude pokračovať v tvorbe Testovacich scenárov.
 * Juraj má na starosť [#12](https://github.com/TIS2024-FMFI/gastro/issues/12).
