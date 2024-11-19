@@ -1,4 +1,4 @@
-# Zápisnica so stretnutia 13.11.
+# Zápisnica zo stretnutia 13.11.
 
 **Prítomní:** všetci
 
