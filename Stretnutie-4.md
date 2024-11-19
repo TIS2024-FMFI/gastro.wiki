@@ -1,4 +1,4 @@
-# Zápisnica so stretnutia 22.10.
+# Zápisnica zo stretnutia 22.10.
 
 **Prítomní:** Všetci
 
