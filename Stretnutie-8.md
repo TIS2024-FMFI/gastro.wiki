@@ -13,9 +13,9 @@ Juraj skontroloval testovacie scenáre a navrhol úpravy, ktoré po konzultácii
 
 _2. Dodatočná práca na návrhu perzistentnej vrstvy_
 
-Po konzultácii s cvičiteľom sme odhalili nedostatky v našom návrhu perzistentnej vrstvi. V tabuľke _SPP_symbol_ sa zrušilo pole _fund_. Do _users_ sme pridali varchar políčko na IBAN. Treba nejako pridať 3 ŠPP prvka a ich príslušné sumy do tabuľky _bussiness_trips_. Po debate sme sa rozhodli, že najjednoduchšie riešenie ako pridať ďaľšie symboly, je pridať priamo do tabuľky políška _SPP_symbol_id1,2,3_ a _amount_eur1,2,3_.
+Po konzultácii s cvičiteľom sme odhalili nedostatky v našom návrhu perzistentnej vrstvy. V tabuľke _SPP_symbol_ sa zrušilo pole _fund_. Do _users_ sme pridali varchar políčko na IBAN. Treba nejako pridať 3 ŠPP prvky a ich príslušné sumy do tabuľky _bussiness_trips_. Po debate sme sa rozhodli, že najjednoduchšie riešenie ako pridať ďaľšie symboly, je pridať priamo do tabuľky políčka _SPP_symbol_id1, 2, 3_ a _amount_eur1, 2, 3_.
 
-V systéme Prítomnosť budeme generovať exel dokument. Tento dokument sa má 12 mesiacov archivovať. Musíme vymyslieť ako.
+V systéme Prítomnosť budeme generovať excel dokument. Tento dokument sa má 12 mesiacov archivovať. Musíme vymyslieť ako.
 
 _2. Ciele do ďalšieho stretnutia_
 * Juraj bude pokračovať v tvorbe implementačných Issues
