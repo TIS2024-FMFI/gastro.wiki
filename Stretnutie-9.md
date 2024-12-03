@@ -10,7 +10,7 @@
 
 _1. Zhrnutie splnených cieľov od posledného stretnutia_
 
-Majka doplnila Testovacie scenáre o testy na chýbajúce požiadavky 3.3.22 - 24. Nikolas s Majkou vytvorili implementačné issues na 13 požiadaviek na systém Pracovné cesty. Zostáva ešte 10 na spracovanie. Lea pokračovala v komunikácii s týmom ŠPP. 
+Majka doplnila Testovacie scenáre o testy na chýbajúce požiadavky 3.3.22 - 24. Nikolas s Majkou vytvorili implementačné issues na 13 požiadaviek na systém Pracovné cesty. Zostáva ešte 10 na spracovanie. Lea pokračovala v komunikácii s tímom ŠPP. 
 
 _2. Preriešenie komunikácie s týmom ŠPP_
 
