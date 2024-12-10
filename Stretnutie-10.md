@@ -21,6 +21,6 @@ _3. Plán implementácie_
 Majka s Leou vytvorili zdielaný dokument na plán implementácie a začali utrieďovať požiadavky podľa priority a vzájomnej závyslosti. Ešte je tam, čo robiť.
 
 _4. Ciele do ďalšieho stretnutia_
-* 5.12. o 8:00 - stretnutie online - začatie s implementáciou
+* 5.12. o 8:00 - stretnutie online - začatie implementácie
 * Majka, Lea, Juraj, Nikolas budú pokračovať v dopĺňaní plánu implementácie
 * ďalšie ciele sa dohodnú na online stretnutí
