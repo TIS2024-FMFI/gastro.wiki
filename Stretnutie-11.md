@@ -22,4 +22,4 @@ Lea rozbehla u seba systém Prítomnosť, aby skontrolovala zmeny, ktoré urobil
 
 _4. Ciele do ďalšieho stretnutia_
 
-Do ďaľšieho stretnutia sa budeme snažiť implementovať, čo najviac z priradených issues.
+Do ďaľšieho stretnutia sa budeme snažiť implementovať čo najviac z priradených issues.
